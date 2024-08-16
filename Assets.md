@@ -1,10 +1,12 @@
-Website assets
+Website Assets
 
 Digit walking forward:
 
-![Digit_forward_0_0](https://github.com/user-attachments/assets/9288a5ff-0558-4b25-b747-20bfc702a061)
-![Digit_forward_0_5](https://github.com/user-attachments/assets/1f7dc0c3-d7e5-4439-beb0-691af7c37496)
-![Digit_forward_1_0](https://github.com/user-attachments/assets/8dd494e6-dcd0-40db-914b-f6f1e7bde927)
+![Digit_forward_0_0](https://github.com/user-attachments/assets/68ddc9a5-b3e3-49f9-b866-c6bc13347499)
+![Digit_forward_0_5](https://github.com/user-attachments/assets/2785b02f-1928-45c6-ac8d-ee8dadcc9fc1)
+![Digit_forward_1_0](https://github.com/user-attachments/assets/fd634052-d6b4-4b37-a31c-8a2ad314821f)
+
+
 
 
 
