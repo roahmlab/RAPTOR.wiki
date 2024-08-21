@@ -2,10 +2,14 @@ Website Assets
 
 Digit walking forward:
 
-![Digit_forward_0_0](https://github.com/user-attachments/assets/0af9e990-eb12-4039-8e1e-b60148be0fe5)
-![Digit_forward_0_5](https://github.com/user-attachments/assets/37d2aead-8387-4f0c-9b87-99bebc5397ba)
-![Digit_forward_1_0](https://github.com/user-attachments/assets/a6a4aea3-f5da-402b-b52f-cb69eca163b0)
+![Digit_forward_0_0](https://github.com/user-attachments/assets/c51de3f1-423d-4875-bf89-1005ede22a68)
+![Digit_forward_0_5](https://github.com/user-attachments/assets/6f0a94cd-9c90-4d8f-ad6a-e7de86b017b6)
+![Digit_forward_1_0](https://github.com/user-attachments/assets/248dac99-740e-4964-be70-d517f2290ba5)
 
 Digit turning
 
-![Digit_turn_0 5](https://github.com/user-attachments/assets/e3917e87-6c86-453e-adbf-ac8fbb0e3ffd)
+![Digit_turning_reduced](https://github.com/user-attachments/assets/27d72fe2-ce3f-4831-aec0-43e78b19b4b2)
+
+Stepping stones
+
+![Digit_upstairs_stepping_stone](https://github.com/user-attachments/assets/7c715902-3192-43ca-83a2-33239c758bf9)
