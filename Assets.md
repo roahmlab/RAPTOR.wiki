@@ -10,6 +10,13 @@ Digit turning
 
 ![Digit_turning_reduced](https://github.com/user-attachments/assets/27d72fe2-ce3f-4831-aec0-43e78b19b4b2)
 
-Stepping stones
+Digit stepping stones
 
 ![Digit_upstairs_stepping_stone](https://github.com/user-attachments/assets/7c715902-3192-43ca-83a2-33239c758bf9)
+
+Talos walking forward
+
+![Talos_forward_0_0](https://github.com/user-attachments/assets/802e8551-666c-4992-bcd4-f56198db432c)
+![Talos_forward_0_5](https://github.com/user-attachments/assets/94ffb2db-00c6-4336-a805-ab4d0647932b)
+![Talos_forward_1_0](https://github.com/user-attachments/assets/bbded95f-8104-4b83-8d96-63e4ab2d9501)
+
