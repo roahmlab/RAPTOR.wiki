@@ -14,6 +14,11 @@ Digit stepping stones
 
 ![Digit_upstairs_stepping_stone](https://github.com/user-attachments/assets/7c715902-3192-43ca-83a2-33239c758bf9)
 
+Digit multiple steps
+
+![Digit_multiple_step](https://github.com/user-attachments/assets/4857ae0c-2bd4-48ea-8bc1-2ed4baa65780)
+
+
 Talos walking forward
 
 ![Talos_forward_0_0](https://github.com/user-attachments/assets/802e8551-666c-4992-bcd4-f56198db432c)
