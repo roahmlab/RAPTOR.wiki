@@ -16,8 +16,7 @@ Digit stepping stones
 
 Digit multiple steps
 
-![Digit_multiple_step](https://github.com/user-attachments/assets/4857ae0c-2bd4-48ea-8bc1-2ed4baa65780)
-
+![Digit_multiple_step](https://github.com/user-attachments/assets/a717d417-fbe5-448f-9b75-04e88c529eda)
 
 Talos walking forward
 
