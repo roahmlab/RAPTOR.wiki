@@ -20,7 +20,7 @@ Digit multiple steps
 
 Talos walking forward
 
-![Talos_forward_0_0](https://github.com/user-attachments/assets/802e8551-666c-4992-bcd4-f56198db432c)
-![Talos_forward_0_5](https://github.com/user-attachments/assets/94ffb2db-00c6-4336-a805-ab4d0647932b)
-![Talos_forward_1_0](https://github.com/user-attachments/assets/bbded95f-8104-4b83-8d96-63e4ab2d9501)
+![Talos_forward_0_0](https://github.com/user-attachments/assets/f9b4eda1-5e3e-47ee-99b2-aa11ee7e8f64)
+![Talos_forward_0_5](https://github.com/user-attachments/assets/ec6c3416-6cbe-49af-afe9-0e96b3d99900)
+![Talos_forward_1_0](https://github.com/user-attachments/assets/a68ab768-917e-4f6f-bd9b-64f0f337c025)
 
