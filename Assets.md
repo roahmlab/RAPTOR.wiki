@@ -24,3 +24,8 @@ Talos walking forward
 ![Talos_forward_0_5](https://github.com/user-attachments/assets/ec6c3416-6cbe-49af-afe9-0e96b3d99900)
 ![Talos_forward_1_0](https://github.com/user-attachments/assets/a68ab768-917e-4f6f-bd9b-64f0f337c025)
 
+Kinova IK
+
+![Kinova_IK_reduced](https://github.com/user-attachments/assets/7587bb5f-4bca-4421-8653-ab7e6a3e9696)
+
+
