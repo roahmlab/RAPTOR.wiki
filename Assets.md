@@ -24,6 +24,12 @@ Talos walking forward
 ![Talos_forward_0_5](https://github.com/user-attachments/assets/ec6c3416-6cbe-49af-afe9-0e96b3d99900)
 ![Talos_forward_1_0](https://github.com/user-attachments/assets/a68ab768-917e-4f6f-bd9b-64f0f337c025)
 
+Unitree G1 walking forward
+
+![unitree-g1-forward-0_0](https://github.com/user-attachments/assets/d0f16a03-e0b9-4844-9d82-1040ec543845)
+![unitree-g1-forward-0_15](https://github.com/user-attachments/assets/07b0763b-6042-49a2-94f5-a655f0553ad2)
+![unitree-g1-forward-0_30](https://github.com/user-attachments/assets/e488b0ae-dd16-42e7-aba2-f461f413c407)
+
 Kinova IK
 
 ![Kinova_IK_reduced](https://github.com/user-attachments/assets/7587bb5f-4bca-4421-8653-ab7e6a3e9696)
