@@ -18,3 +18,16 @@ https://github.com/user-attachments/assets/320cb0c1-93ef-435f-9608-69ef6d79bf70
 
 https://github.com/user-attachments/assets/049d309e-1422-45e2-9b64-0aca9998cf96
 
+Kinova system identification hardware videos
+
+
+https://github.com/user-attachments/assets/fb6bd5c8-f78d-40ac-9806-607e0ccdec75
+
+
+https://github.com/user-attachments/assets/6f498860-7d25-4499-a5f3-ce85d96165ac
+
+
+https://github.com/user-attachments/assets/48b3362a-d908-42be-894a-e9de7d5104ea
+
+
+
